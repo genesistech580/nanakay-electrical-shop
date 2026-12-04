@@ -4,7 +4,7 @@
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0879E8",
-    "theme_color": "#FFFFFF",
+    "theme_color": "#0879E8",
     "description": "NanaKay Electrical Shop inventory, sales, and finance.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
