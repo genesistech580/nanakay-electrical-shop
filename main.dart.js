@@ -56722,7 +56722,7 @@ if(n.w)return new A.yG(new A.aOs(n),m)
 if(n.y)return A.lp(!1,m,A.vf(B.dx,B.S3,m,m,new A.aOt(n),new A.aOu(n),m,new A.aOv(n),m),m,m,m,m,!0,m,m,m,new A.aOw(n),m,m)
 s=B.I.tu(0.12)
 r=A.fj(22)
-r=A.f2(m,new A.aD(B.jb,A.b_4("assets/brand/nanakay_mark_light.png",m,m),m),B.a2,m,m,new A.d7(s,m,m,r,m,m,B.bf),m,72,m,m,m,m,72)
+r=A.f2(m,new A.aD(B.jb,A.b_4("assets/brand/nanakay_app_icon.png",m,m),m),B.a2,m,m,new A.d7(s,m,m,r,m,m,B.bf),m,72,m,m,m,m,72)
 s=n.r
 q=A.ae(s?"Set up owner access":"Welcome back",m,m,m,B.QC,m,m,m)
 p=A.ae(s?"Create a password or PIN to unlock the shop on this device.":"Enter your owner password or PIN to continue.",m,m,m,B.dI,m,m,m)
@@ -57015,7 +57015,7 @@ p=B.n.dN(r,0,new A.aO9())
 k=m.f
 k=(k==null?l:k.e.length!==0)===!0?new A.lE(B.d7.bQ(k.e),1):l
 j=t.p
-k=A.pY(A.b([new A.aD(B.Ym,new A.q4(A.b_4("assets/brand/nanakay_mark_dark.png",25,25),B.dV,B.b4,k,l),l)],j),B.b4,l,B.aYx,B.bab,86)
+k=A.pY(A.b([new A.aD(B.Ym,new A.q4(A.b_4("assets/brand/nanakay_app_icon.png",25,25),B.dV,B.b4,k,l),l)],j),B.b4,l,B.aYx,B.bab,86)
 s=A.b([],j)
 o=m.a.e
 if(o!=null)s.push(A.dS(A.iW(!1,l,l,l,!0,l,l,l,!0,l,B.a09,l,l,l,l,o,!1,l,l,l,l,l,B.b6A,l,B.b72,l,B.rh,l),l,l,l,l,l))
@@ -57125,7 +57125,7 @@ $1(a){return A.j(a.h(0,"name"))+": "+A.j(a.h(0,"quantity"))+" left (limit "+A.j(
 $S:133}
 A.Mn.prototype={
 J(a){var s=null,r=this.c,q=r?B.aY:B.R,p=this.d,o=p?B.I.tu(0.2):B.b4,n=A.fj(14),m=t.p
-n=A.b([A.f2(s,A.b_4("assets/brand/nanakay_mark_light.png",s,s),B.a2,s,s,new A.d7(o,s,s,n,s,s,B.bf),s,42,s,B.jd,s,s,42)],m)
+n=A.b([A.f2(s,A.b_4("assets/brand/nanakay_app_icon.png",s,s),B.a2,s,s,new A.d7(o,s,s,n,s,s,B.bf),s,42,s,B.jd,s,s,42)],m)
 if(!r){r=A.ae("NanaKay Electrical Shop",1,B.bG,s,A.fa(s,s,p?B.I:B.bq,s,s,s,s,s,s,s,s,16,s,s,B.cn,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)
 B.n.P(n,A.b([B.fU,new A.fT(1,B.cB,A.bA(A.b([r,B.ik,A.ae("ELECTRICAL SHOP",s,s,s,A.fa(s,s,p?B.iR:B.lf,s,s,s,s,s,s,s,s,10,s,s,B.fu,s,s,!0,s,1.5,s,s,s,s,s,s),s,s,s)],m),B.aH,B.N,B.aY,B.a_),s)],m))}return A.cl(n,B.Y,B.N,q,0)}}
 A.xu.prototype={
